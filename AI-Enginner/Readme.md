@@ -4,12 +4,5 @@ AI Engineering is the process of designing and implementing AI systems using pre
 
 ## Track
 
-### Introduction
-
-- [x] 1 model per task
-- [x] foundation models
-- [] from demo to product
-- [] AI Engineer VS ML Engineer
-- [] 5 jobs models do well
-- [] When to use plain code instead
-- [] How building changes with a model
+[AI Engineering by Chip Huyen](https://github.com/meerilahi/Books-Collection/blob/main/AI%20Engineering%20by%20Chip%20Huyen.pdf)
+[Article - What Is an AI Engineer?](https://www.coursera.org/articles/ai-engineer)
